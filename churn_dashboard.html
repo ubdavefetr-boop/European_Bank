@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>European Bank Retention Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f7fb; color: #111827; }
+    .page { max-width: 1200px; margin: 0 auto; padding: 24px; }
+    .hero { background: linear-gradient(135deg, #0f172a, #2563eb); color: white; padding: 28px; border-radius: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 20px 0; }
+    .card { background: white; border-radius: 14px; padding: 16px; box-shadow: 0 4px 14px rgba(0,0,0,0.06); }
+    .metric { font-size: 28px; font-weight: 700; }
+    .section { margin-top: 22px; }
+    .bars { display: flex; gap: 12px; align-items: flex-end; min-height: 220px; margin-top: 12px; }
+    .bar-group { flex: 1; text-align: center; }
+    .bar-track { height: 160px; display: flex; align-items: flex-end; justify-content: center; background: #eef2ff; border-radius: 10px; padding: 6px; }
+    .bar-fill { width: 100%; border-radius: 8px; min-height: 12px; }
+    .bar-label { font-weight: 700; margin-bottom: 6px; }
+    .bar-value { margin-top: 6px; font-size: 13px; }
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; }
+    th, td { padding: 10px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+    th { background: #eff6ff; }
+    ul { line-height: 1.7; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="hero">
+      <h1>European Bank Retention Intelligence Dashboard</h1>
+      <p>This report summarizes the churn model outputs, risk segmentation, and scenario insights that can be used for retention planning.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card"><div>Overall churn rate</div><div class="metric">20.4%</div></div>
+      <div class="card"><div>Highest-risk geography</div><div class="metric">Germany</div></div>
+      <div class="card"><div>Inactive accounts at risk</div><div class="metric">4849</div></div>
+      <div class="card"><div>Low-balance vulnerable segment</div><div class="metric">2393</div></div>
+    </div>
+
+    <div class="section">
+      <h2>Risk by geography</h2>
+      <div class="bars"><div class="bar-group"><div class="bar-label">Germany</div><div class="bar-track"><div class="bar-fill" style="height:45px;background:#2563eb;"></div></div><div class="bar-value">32.4%</div></div><div class="bar-group"><div class="bar-label">Spain</div><div class="bar-track"><div class="bar-fill" style="height:23px;background:#2563eb;"></div></div><div class="bar-value">16.7%</div></div><div class="bar-group"><div class="bar-label">France</div><div class="bar-track"><div class="bar-fill" style="height:22px;background:#2563eb;"></div></div><div class="bar-value">16.2%</div></div></div>
+    </div>
+
+    <div class="section">
+      <h2>Scenario insights</h2>
+      <ul>
+        <li>Germany should be prioritized for localized retention campaigns and loyalty offers.</li>
+        <li>Inactive members are especially exposed and should be targeted with engagement and service-touch programs.</li>
+        <li>Low-balance customers with low activity are vulnerable and may benefit from personalized cross-sell or reward offers.</li>
+        <li>High balance-to-salary ratio customers may be financially constrained or exploring alternatives, so proactive outreach is warranted.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Top-risk customers</h2>
+      <table>
+        <thead>
+          <tr><th>Customer ID</th><th>Surname</th><th>Geography</th><th>Probability</th><th>Risk Score</th><th>Risk Tier</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>15791053</td><td>Lucciano</td><td>Germany</td><td>100.0%</td><td>100.0</td><td>High</td></tr><tr><td>15786463</td><td>Hsing</td><td>Germany</td><td>94.3%</td><td>94.3</td><td>High</td></tr><tr><td>15677764</td><td>Chao</td><td>Germany</td><td>88.2%</td><td>88.2</td><td>High</td></tr><tr><td>15798024</td><td>Lori</td><td>Germany</td><td>86.3%</td><td>86.3</td><td>High</td></tr><tr><td>15808851</td><td>Bufkin</td><td>Germany</td><td>85.8%</td><td>85.8</td><td>High</td></tr><tr><td>15579345</td><td>Murphy</td><td>Germany</td><td>85.5%</td><td>85.5</td><td>High</td></tr><tr><td>15737647</td><td>Obioma</td><td>Germany</td><td>85.5%</td><td>85.5</td><td>High</td></tr><tr><td>15653050</td><td>Norriss</td><td>Germany</td><td>84.7%</td><td>84.7</td><td>High</td></tr><tr><td>15653251</td><td>Hickey</td><td>France</td><td>84.6%</td><td>84.6</td><td>High</td></tr><tr><td>15621644</td><td>Lombardi</td><td>Germany</td><td>84.5%</td><td>84.5</td><td>High</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
